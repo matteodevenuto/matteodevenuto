@@ -6,22 +6,6 @@ I build tools, mostly with AI coding agents, that help traders manage risk, unde
 
 ## Commercial products
 
-### Forexizer Calculator
-
-Cross-platform position-sizing app for traders managing multiple accounts and asset classes. I built and shipped the mobile apps, backend services, subscriptions, account sync, and macOS support. The product has surpassed 700 downloads across iOS, Android, and macOS.
-
-<p align="center">
-  <a href="https://forexizer.app/calculator">
-    <img src="https://www.forexizer.app/img/552shots_so.png" alt="Forexizer Calculator on three mobile screens" width="720">
-  </a>
-</p>
-
-**Stack:** React Native, Expo, Node.js, Express, MongoDB, Railway, RevenueCat
-
-**Source:** Private commercial repository
-
-[GitHub case study](https://github.com/matteodevenuto/forexizer-calculator) · [Full case study](https://matteodevenuto.com/projects/forexizer) · [Explore the product](https://forexizer.app/calculator) · [Watch the demo](https://www.youtube.com/watch?v=URG3n68VCOc)
-
 ### Forexizer Journal
 
 A trading journal and workspace that keeps planning, live sync from MetaTrader and cTrader (self-hosted MT4/MT5 workers on Hetzner), a custom trade-replay chart, imports from more than 20 platforms, prop-firm tracking, backtesting, review routines, and an AI assistant together. AI apps such as Claude and ChatGPT can read it through an MCP connector. Live since November 2026.
@@ -37,6 +21,22 @@ A trading journal and workspace that keeps planning, live sync from MetaTrader a
 **Source:** Private commercial repository
 
 [GitHub case study](https://github.com/matteodevenuto/forexizer-journal) · [Try it free](https://forexizer.app) · [What's new](https://forexizer.app/blog/six-days-in)
+
+### Forexizer Calculator
+
+Cross-platform position-sizing app for traders managing multiple accounts and asset classes. I built and shipped the mobile apps, backend services, subscriptions, account sync, and macOS support. The product has surpassed 700 downloads across iOS, Android, and macOS.
+
+<p align="center">
+  <a href="https://forexizer.app/calculator">
+    <img src="https://www.forexizer.app/img/552shots_so.png" alt="Forexizer Calculator on three mobile screens" width="720">
+  </a>
+</p>
+
+**Stack:** React Native, Expo, Node.js, Express, MongoDB, Railway, RevenueCat
+
+**Source:** Private commercial repository
+
+[GitHub case study](https://github.com/matteodevenuto/forexizer-calculator) · [Full case study](https://matteodevenuto.com/projects/forexizer) · [Explore the product](https://forexizer.app/calculator) · [Watch the demo](https://www.youtube.com/watch?v=URG3n68VCOc)
 
 ## Open source
 
