@@ -2,7 +2,7 @@
 
 Founder, product builder, and forex trader based in Monaco 🇲🇨
 
-I build tools that help traders manage risk, understand their performance, and make better decisions.
+I build tools, mostly with AI coding agents, that help traders manage risk, understand their performance, and make better decisions.
 
 ## Commercial products
 
@@ -22,19 +22,21 @@ Cross-platform position-sizing app for traders managing multiple accounts and as
 
 [GitHub case study](https://github.com/matteodevenuto/forexizer-calculator) · [Full case study](https://matteodevenuto.com/projects/forexizer) · [Explore the product](https://forexizer.app/calculator) · [Watch the demo](https://www.youtube.com/watch?v=URG3n68VCOc)
 
-### Forexizer Command Center
+### Forexizer Journal
 
-A trading workspace for account management, risk limits, performance analytics, planning, journaling, and position sizing. Currently in active development.
+A trading journal and workspace that keeps planning, live sync from MetaTrader and cTrader, imports from more than 20 platforms, prop-firm tracking, backtesting, review routines, and an AI assistant together. AI apps such as Claude and ChatGPT can read it through an MCP connector. Live since November 2026.
 
 <p align="center">
-  <a href="https://forexizer.app/#waitlist">
-    <img src="https://www.forexizer.app/img/command-center-dark.png" alt="Forexizer Command Center trading dashboard" width="900">
+  <a href="https://forexizer.app">
+    <img src="https://forexizer.app/img/blog/six-days-in/dashboard.jpg" alt="Forexizer Journal dashboard" width="900">
   </a>
 </p>
 
+**Stack:** Next.js, React, TypeScript, Cloudflare Workers, PlanetScale Postgres, Prisma, Better Auth, Vercel AI SDK, Paddle
+
 **Source:** Private commercial repository
 
-[GitHub case study](https://github.com/matteodevenuto/forexizer-command-center) · [Join the waitlist](https://forexizer.app/#waitlist)
+[GitHub case study](https://github.com/matteodevenuto/forexizer-journal) · [Try it free](https://forexizer.app) · [What's new](https://forexizer.app/blog/six-days-in)
 
 ## Open source
 
