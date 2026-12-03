@@ -20,7 +20,7 @@ A trading journal and workspace that keeps planning, live sync from MetaTrader a
 
 **Source:** Private commercial repository
 
-[GitHub case study](https://github.com/matteodevenuto/forexizer-journal) · [Try it free](https://forexizer.app) · [What's new](https://forexizer.app/blog/six-days-in)
+[GitHub case study](https://github.com/matteodevenuto/forexizer-journal) · [Full case study](https://matteodevenuto.com/projects/forexizer-journal) · [Try it free](https://forexizer.app) · [What's new](https://forexizer.app/changelog)
 
 ### Forexizer Calculator
 
