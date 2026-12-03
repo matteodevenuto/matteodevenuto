@@ -24,15 +24,15 @@ Cross-platform position-sizing app for traders managing multiple accounts and as
 
 ### Forexizer Journal
 
-A trading journal and workspace that keeps planning, live sync from MetaTrader and cTrader, imports from more than 20 platforms, prop-firm tracking, backtesting, review routines, and an AI assistant together. AI apps such as Claude and ChatGPT can read it through an MCP connector. Live since November 2026.
+A trading journal and workspace that keeps planning, live sync from MetaTrader and cTrader (self-hosted MT4/MT5 workers on Hetzner), a custom trade-replay chart, imports from more than 20 platforms, prop-firm tracking, backtesting, review routines, and an AI assistant together. AI apps such as Claude and ChatGPT can read it through an MCP connector. Live since November 2026.
 
 <p align="center">
   <a href="https://forexizer.app">
-    <img src="https://forexizer.app/img/blog/six-days-in/dashboard.jpg" alt="Forexizer Journal dashboard" width="900">
+    <img src="https://forexizer.app/img/app/dashboard-dark.webp" alt="Forexizer Journal dashboard" width="900">
   </a>
 </p>
 
-**Stack:** Next.js, React, TypeScript, Cloudflare Workers, PlanetScale Postgres, Prisma, Better Auth, Vercel AI SDK, Paddle
+**Stack:** Next.js, React, TypeScript, Cloudflare Workers, PlanetScale Postgres, Prisma, Better Auth, Gemini on Vertex AI, Hetzner, Docker, Python, Paddle
 
 **Source:** Private commercial repository
 
