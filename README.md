@@ -22,6 +22,22 @@ A trading journal and workspace that keeps planning, live sync from MetaTrader a
 
 [GitHub case study](https://github.com/matteodevenuto/forexizer-journal) · [Full case study](https://matteodevenuto.com/projects/forexizer-journal) · [Try it free](https://forexizer.app) · [What's new](https://forexizer.app/changelog)
 
+### Forexizer Connect
+
+A read-only trade data API for MetaTrader 4 and 5 accounts, built for businesses. It's the Forexizer Journal sync engine as its own product: clients connect accounts with the investor password and get trades back as JSON, with webhooks, scheduled sync, and a self-serve dashboard. In progress.
+
+<p align="center">
+  <a href="https://connect.forexizer.com">
+    <img src="https://raw.githubusercontent.com/matteodevenuto/forexizer-connect/main/assets/connect-landing.webp" alt="Forexizer Connect landing page" width="900">
+  </a>
+</p>
+
+**Stack:** TypeScript, Cloudflare Workers, Cloudflare D1, Hetzner, Docker, Wine, Python, Paddle, Resend
+
+**Source:** Private commercial repository
+
+[GitHub case study](https://github.com/matteodevenuto/forexizer-connect) · [Full case study](https://matteodevenuto.com/projects/forexizer-connect) · [Visit the site](https://connect.forexizer.com) · [API docs](https://connect.forexizer.com/docs)
+
 ### Forexizer Calculator
 
 Cross-platform position-sizing app for traders managing multiple accounts and asset classes. I built and shipped the mobile apps, backend services, subscriptions, account sync, and macOS support. The product has surpassed 700 downloads across iOS, Android, and macOS.
