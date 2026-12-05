@@ -22,6 +22,22 @@ A trading journal and workspace that keeps planning, live sync from MetaTrader a
 
 [GitHub case study](https://github.com/matteodevenuto/forexizer-journal) · [Full case study](https://matteodevenuto.com/projects/forexizer-journal) · [Try it free](https://forexizer.app) · [What's new](https://forexizer.app/changelog)
 
+### Forexizer Calculator
+
+Cross-platform position-sizing app for traders managing multiple accounts and asset classes. I built and shipped the mobile apps, backend services, subscriptions, account sync, and macOS support. Live on iOS, Android, and macOS, with more than 700 downloads.
+
+<p align="center">
+  <a href="https://forexizer.app/calculator">
+    <img src="https://www.forexizer.app/img/552shots_so.png" alt="Forexizer Calculator on three mobile screens" width="720">
+  </a>
+</p>
+
+**Stack:** React Native, Expo, Node.js, Express, MongoDB, Railway, RevenueCat
+
+**Source:** Private commercial repository
+
+[GitHub case study](https://github.com/matteodevenuto/forexizer-calculator) · [Full case study](https://matteodevenuto.com/projects/forexizer) · [Explore the product](https://forexizer.app/calculator) · [Watch the demo](https://www.youtube.com/watch?v=URG3n68VCOc)
+
 ### Forexizer Connect
 
 A read-only trade data API for MetaTrader 4 and 5 accounts, built for businesses. It's the Forexizer Journal sync engine as its own product: clients connect accounts with the investor password and get trades back as JSON, with webhooks, scheduled sync, and a self-serve dashboard. In progress.
@@ -37,22 +53,6 @@ A read-only trade data API for MetaTrader 4 and 5 accounts, built for businesses
 **Source:** Private commercial repository
 
 [GitHub case study](https://github.com/matteodevenuto/forexizer-connect) · [Full case study](https://matteodevenuto.com/projects/forexizer-connect) · [Visit the site](https://connect.forexizer.com) · [API docs](https://connect.forexizer.com/docs)
-
-### Forexizer Calculator
-
-Cross-platform position-sizing app for traders managing multiple accounts and asset classes. I built and shipped the mobile apps, backend services, subscriptions, account sync, and macOS support. The product has surpassed 700 downloads across iOS, Android, and macOS.
-
-<p align="center">
-  <a href="https://forexizer.app/calculator">
-    <img src="https://www.forexizer.app/img/552shots_so.png" alt="Forexizer Calculator on three mobile screens" width="720">
-  </a>
-</p>
-
-**Stack:** React Native, Expo, Node.js, Express, MongoDB, Railway, RevenueCat
-
-**Source:** Private commercial repository
-
-[GitHub case study](https://github.com/matteodevenuto/forexizer-calculator) · [Full case study](https://matteodevenuto.com/projects/forexizer) · [Explore the product](https://forexizer.app/calculator) · [Watch the demo](https://www.youtube.com/watch?v=URG3n68VCOc)
 
 ## Open source
 
