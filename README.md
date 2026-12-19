@@ -72,7 +72,7 @@ A read-only trade data API for MetaTrader 4 and 5 accounts, built for businesses
 ## About me
 
 - Founder at [Granbras Consulting](https://granbrasconsulting.mc)
-- Forex trader at [Falcon FX](https://falconfx.com)
+- Forex trader since 2018, member of the [Falcon FX](https://falconfx.com) community
 - Linux and open-source enthusiast
 - I take on a small number of outside projects: [work with me](https://matteodevenuto.com/work-with-me)
 
