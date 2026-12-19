@@ -24,7 +24,7 @@ A trading journal and workspace that keeps planning, live sync from MetaTrader a
 
 ### Forexizer Calculator
 
-Cross-platform position-sizing app for traders managing multiple accounts and asset classes. I built and shipped the mobile apps, backend services, subscriptions, account sync, and macOS support. Live on iOS, Android, and macOS, with more than 700 downloads.
+Cross-platform position-sizing app for traders managing multiple accounts and asset classes. I built and shipped the mobile apps, backend services, subscriptions, account sync, and macOS support. Live on iOS, Android, and macOS, with more than 1,000 downloads.
 
 <p align="center">
   <a href="https://forexizer.app/calculator">
@@ -40,7 +40,7 @@ Cross-platform position-sizing app for traders managing multiple accounts and as
 
 ### Forexizer Connect
 
-A read-only trade data API for MetaTrader 4 and 5 accounts, built for businesses. It's the Forexizer Journal sync engine as its own product: clients connect accounts with the investor password and get trades back as JSON, with webhooks, scheduled sync, and a self-serve dashboard. In progress.
+A read-only trade data API for MetaTrader 4 and 5 accounts, built for businesses. It's the Forexizer Journal sync engine as its own product: clients connect accounts with the investor password and get trades back as JSON, with webhooks, scheduled sync, and a self-serve dashboard. Live since December 2026.
 
 <p align="center">
   <a href="https://connect.forexizer.com">
@@ -62,16 +62,18 @@ A read-only trade data API for MetaTrader 4 and 5 accounts, built for businesses
 
 ## Writing
 
+- [My App Became My API's First Customer](https://matteodevenuto.com/blog/2026/my-app-became-my-apis-first-customer)
+- [The Bug That Locked Out Paying Customers](https://matteodevenuto.com/blog/2026/the-bug-that-locked-out-paying-customers)
+- [How I Run Live Exchange Rates on a Cheap API Tier](https://matteodevenuto.com/blog/2026/how-i-run-live-exchange-rates-on-a-cheap-api-tier)
 - [The RGB Flashing Dead End in My Corsair Commander CORE Plugin](https://www.matteodevenuto.com/blog/2026/corsair-commander-core-rgb-flashing)
 - [I Couldn't Make Omarchy Wake Up on My 2017 MacBook Pro](https://matteodevenuto.com/blog/2026/i-couldnt-make-omarchy-wake-up-on-my-2017-macbook-pro)
 - [Why My MacBook's T1 Stopped Working After Installing Omarchy](https://matteodevenuto.com/blog/2026/why-my-macbooks-t1-stopped-working-after-installing-omarchy)
-- [How I Run Live Exchange Rates on a Cheap API Tier](https://matteodevenuto.com/blog/2026/how-i-run-live-exchange-rates-on-a-cheap-api-tier)
-- [The Bug That Locked Out Paying Customers](https://matteodevenuto.com/blog/2026/the-bug-that-locked-out-paying-customers)
 
 ## About me
 
 - Founder at [Granbras Consulting](https://granbrasconsulting.mc)
-- Forex trader at [Falcon FX](https://falconfx.com/?url=17340)
+- Forex trader at [Falcon FX](https://falconfx.com)
 - Linux and open-source enthusiast
+- I take on a small number of outside projects: [work with me](https://matteodevenuto.com/work-with-me)
 
 [Blog](https://matteodevenuto.com) · [X](https://x.com/matteodevenuto) · [LinkedIn](https://linkedin.com/in/matteodevenuto) · [Instagram](https://instagram.com/matteodevenuto) · [YouTube](https://youtube.com/@matteodevenuto) · [Email](mailto:github@matteodevenuto.com)
