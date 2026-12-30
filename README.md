@@ -6,7 +6,7 @@ I also run [Granbras Consulting](https://granbrasconsulting.mc).
 
 ## Code
 
-- [Forexizer Connect examples](https://github.com/matteodevenuto/forexizer-connect-examples): Node and Python scripts for the MetaTrader trade-data API.
+- [Forexizer Connect](https://github.com/matteodevenuto/forexizer-connect): Python and Node.js SDKs for the MetaTrader trade-data API.
 - [Omarchy plugins](https://github.com/matteodevenuto?tab=repositories): calendar clock, F1 sessions, Corsair cooling.
 
 ## Writing
